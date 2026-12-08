@@ -1,0 +1,14 @@
+#include<stdio.h>
+int main(){
+    long long int n;
+    int s,a;
+    s=0;
+    printf("Enter the number : ");
+    scanf("%lld",&n);
+    while(n>0){
+        a=n%10;
+        s=s+a;
+        n=n/10;
+    }
+    printf("Sum of Digits : %d",s);
+}
