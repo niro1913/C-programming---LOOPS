@@ -1,0 +1,11 @@
+#include<stdio.h>
+int main(){
+    int i,b,e;
+    int r=1;
+    scanf("%d",&b);
+    scanf("%d",&e);
+    for(i=1;i<=e;i++){
+        r=r*b;
+    }
+    printf("Power of %d^%d =%d",b,e,r);
+}
