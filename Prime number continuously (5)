@@ -1,0 +1,20 @@
+#include <stdio.h>
+int main(){
+    int n,num,c;
+    int f=0;
+    scanf("%d",&n);
+    num=n+1;
+    while(f<5){
+        c=0;
+        for(int i=1;i<=num;i++){
+            if(num%i==0){
+                c++;
+            }
+        }
+            if(c==2){
+                printf("%d\n",num);
+                f++;
+            }
+        num++;
+    }
+}
